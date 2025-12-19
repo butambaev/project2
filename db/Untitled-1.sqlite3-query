@@ -1,0 +1,7 @@
+-- database: ./todo.db
+
+-- Use the ▷ button in the top right corner to run the entire file.
+
+SELECT * FROM tasks;
+
+ALTER TABLE tasks ADD COLUMN completed INTEGER DEFAULT 0;
